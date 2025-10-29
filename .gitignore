@@ -47,3 +47,8 @@ testem.log
 # OS files
 .DS_Store
 Thumbs.db
+backend/.env
+backend/.env.*
+frontend/.env
+frontend/.env.*
+

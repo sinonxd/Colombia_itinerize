@@ -1,0 +1,22 @@
+
+
+### Generación IA de itinerario 
+POST http://localhost:3000/api/generar-itinerario
+Content-Type: application/json
+
+{
+  "userEmail": "juaneskfire@gmail.com",
+  "nombre": "Prueba IA",
+  "ciudad": "Cartagena",
+  "destinos": ["Getsemaní", "Islas del Rosario"],
+  "dias": 1,
+  "fecha_inicio": "2025-11-10",
+  "intereses": ["gastronomia", "historia"],
+  "presupuesto": "500",
+  "ritmo": "moderado",
+  "notas": "Viaje corto"
+}
+
+### Nota
+### - Debe haber una línea en blanco entre cabeceras y cuerpo JSON.
+### - Si no defines `OPENROUTER_API_KEY`, el backend devuelve un plan de fallback.
